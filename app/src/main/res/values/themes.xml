@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Android 8-9: tema chiaro di sistema -->
+    <style name="Theme.BBShield" parent="android:Theme.Material.Light.NoActionBar">
+        <item name="android:colorAccent">#17896A</item>
+        <item name="android:colorPrimary">#17896A</item>
+        <item name="android:colorPrimaryDark">#0F6F5C</item>
+    </style>
+</resources>

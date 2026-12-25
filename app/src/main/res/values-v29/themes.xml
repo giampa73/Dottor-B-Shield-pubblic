@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Android 10+: segue il tema chiaro/scuro del telefono -->
+    <style name="Theme.BBShield" parent="android:Theme.DeviceDefault.DayNight">
+        <item name="android:windowActionBar">false</item>
+        <item name="android:windowNoTitle">true</item>
+        <item name="android:colorAccent">#22A682</item>
+        <item name="android:colorPrimary">#17896A</item>
+    </style>
+</resources>
